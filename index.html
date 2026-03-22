@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om | Creative Portfolio</title>
+  <meta name="description" content="Portfolio of Om: Designer, Developer, and Creative Thinker.">
+
+  <!-- Font Preconnects -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Custom Mouse Cursor Effect -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Top Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Background Texture Layers -->
+  <div class="grain-overlay"></div>
+  <div class="vignette-overlay"></div>
+  <div class="film-flicker"></div> <!-- Subtle film burn/flicker -->
+
+  <!-- Global Decorative Stamps & Stains -->
+  <div class="coffee-stain stain-1 scroll-scale"></div>
+  <div class="coffee-stain stain-2 scroll-rotate" style="top:40%;"></div>
+  <div class="ink-splotch splotch-1 parallax-scroll" data-speed="0.1"></div>
+  <div class="ink-splotch splotch-2 parallax-scroll" data-speed="-0.15"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar slide-down">
+    <a href="#home" class="logo magnetic">Om.</a>
+    <div class="nav-links">
+      <a href="#about" class="magnetic">01/ About</a>
+      <a href="#projects" class="magnetic">02/ Projects</a>
+      <a href="#expertise" class="magnetic">03/ Skills</a>
+      <a href="#contact" class="magnetic">04/ Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <!-- Scroll-Driven Backdrops -->
+      <div class="text-bg bg-ampersand scroll-rotate" style="top: -10%; right: -5%;">&</div>
+      <div class="text-bg bg-text scroll-shift-left" style="bottom: 5%; left: 0;">VISUALS &amp; LOGIC</div>
+
+      <!-- Draggable Scattered Elements in Hero -->
+      <div class="draggable scattered-item slide-down" style="top: 15%; left: 8%;" data-rotation="-15deg">
+        <div class="postmark-stamp">NEW YORK<br><span>OCT 1926</span></div>
+        <div class="drag-hint">Grab & Pull</div>
+      </div>
+
+      <div class="hero-content">
+        <span class="vintage-label fade-up stagger-1">Welcome to my space</span>
+        <h1 class="hero-title glitch fade-up stagger-2" data-text="Om.">Om.</h1>
+        <h2 class="hero-subtitle typewriter">Designer • Developer • Creative Thinker</h2>
+        <div class="hero-text fade-up stagger-3">
+          <p class="hero-tagline">“I build digital experiences that are simple, beautiful, and easy to use.”</p>
+        </div>
+        <div class="hero-cta fade-up stagger-4">
+          <a href="#projects" class="btn btn-primary magnetic-btn">View My Work</a>
+          <a href="#contact" class="btn btn-vintage magnetic-btn">Send a Message</a>
+        </div>
+      </div>
+
+      <!-- Spinning Circular Text Badge -->
+      <div class="spinning-badge parallax-scroll" data-speed="0.25">
+        <svg viewBox="0 0 100 100">
+          <path id="curve" d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0"></path>
+          <text>
+            <textPath href="#curve">EXPLORE THE ARCHIVE • EST 2026 •</textPath>
+          </text>
+        </svg>
+        <div class="badge-center">↓</div>
+      </div>
+
+      <div class="hero-decor stamp-decor slide-left">APPROVED</div>
+      <div class="hero-decor handwriting-decor fade-up stagger-4">Let's create...</div>
+      <div class="side-label left parallax-scroll" data-speed="-0.1">EST. 2026</div>
+      <div class="side-label right parallax-scroll" data-speed="0.15">CREATIVE DEVELOPER</div>
+    </section>
+
+    <!-- Dynamic Marquee Divider -->
+    <div class="marquee-container parallax-scroll" data-speed="-0.05">
+      <div class="marquee-content">
+        <span>IDEAS TO REALITY &nbsp;✦&nbsp; CLEAN CODE &nbsp;✦&nbsp; USER FOCUSED &nbsp;✦&nbsp; CREATIVE DESIGN
+          &nbsp;✦&nbsp; PROBLEM SOLVING &nbsp;✦&nbsp; </span>
+        <span>IDEAS TO REALITY &nbsp;✦&nbsp; CLEAN CODE &nbsp;✦&nbsp; USER FOCUSED &nbsp;✦&nbsp; CREATIVE DESIGN
+          &nbsp;✦&nbsp; PROBLEM SOLVING &nbsp;✦&nbsp; </span>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="section-transition torn-bottom"></div>
+
+      <!-- Scroll-Driven Backdrops -->
+      <div class="text-bg bg-number hover-glow parallax-scroll" data-speed="0.1" style="top: 0; right: 0;">01</div>
+      <div class="text-bg vintage-stamp scroll-rotate parallax-scroll" data-speed="-0.1" style="bottom: 5%; left: -5%;">
+        ☞ CRAFTED BY HAND</div>
+
+      <div class="container about-grid">
+        <div class="about-visual slide-left">
+
+          <!-- Polaroid Photo Display -->
+          <div class="polaroid tilt-card magnetic">
+            <div class="tape"></div>
+            <!-- Updated Image Container for user photo -->
+            <div class="polaroid-image">
+              <!-- Replace 'your-photo.jpg' with your actual image path -->
+              <!-- Default vintage placeholder used here for preview -->
+              <img src="https://images.unsplash.com/photo-1544168190-79c15427008f?w=400&q=80" alt="My Portrait"
+                class="user-photo">
+            </div>
+            <div class="polaroid-caption">Circa 2026</div>
+          </div>
+
+          <!-- Creative Resume Download -->
+          <a href="./om.ahire_resume.pdf" target="_blank" class="resume-dossier magnetic fade-up stagger-2">
+            <div class="wax-seal"></div>
+            <div class="dossier-label">Open Dossier</div>
+            <div class="dossier-meta">RESUME • PDF</div>
+          </a>
+        </div>
+
+        <div class="about-text-container">
+          <h2 class="section-title fade-up">PART 01<br><span>About Me</span></h2>
+          <div class="about-content fade-up stagger-1 newspaper-columns">
+            <p class="drop-cap">I’m a Computer Science student who loves building products that combine logical thinking
+              with creative design.</p>
+            <p>From developing complete systems from scratch to designing clear and friendly interfaces, I focus on
+              creating solutions that are not just useful, but also truly enjoyable for people to use. Every line of
+              code I write is part of a bigger story.</p>
+            <p>Whether I'm debugging complex logic or aligning pixels on a precise grid, my approach remains exactly the
+              same: meticulous, thoughtful, and deeply invested in the final product.</p>
+          </div>
+          <div class="handwritten-highlight fade-up stagger-2" style="margin-top: 3rem; text-align: center;">I believe
+            technology shouldn't just work — it should feel right.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secondary Marquee -->
+    <div class="marquee-container reverse parallax-scroll" data-speed="0.05">
+      <div class="marquee-content">
+        <span>FRONTEND &nbsp;✦&nbsp; BACKEND &nbsp;✦&nbsp; UI/UX &nbsp;✦&nbsp; DATABASES &nbsp;✦&nbsp; </span>
+        <span>FRONTEND &nbsp;✦&nbsp; BACKEND &nbsp;✦&nbsp; UI/UX &nbsp;✦&nbsp; DATABASES &nbsp;✦&nbsp; </span>
+        <span>FRONTEND &nbsp;✦&nbsp; BACKEND &nbsp;✦&nbsp; UI/UX &nbsp;✦&nbsp; DATABASES &nbsp;✦&nbsp; </span>
+      </div>
+    </div>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <!-- Scroll-Driven Backdrops -->
+      <div class="text-bg bg-number parallax-scroll" data-speed="-0.08" style="top: 15%; left: -5%;">02</div>
+      <div class="text-bg bg-text scroll-shift-right" style="bottom: 10%; right: 0;">CASE STUDIES</div>
+
+      <!-- Draggable Scattered Elements in Projects -->
+      <div class="draggable scattered-item slide-left" style="top: 20%; right: -5%; z-index:10;" data-rotation="25deg">
+        <div class="polaroid-mini">
+          <div class="polaroid-image crosshatch-bg"></div>
+          <p>Ref 042X</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="section-header slide-left">
+          <span class="vintage-label">Selected Works</span>
+          <h2 class="section-title">PART 02<br><span>My Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+
+          <!-- Box 1 -->
+          <div class="ticket-card tilt-card fade-up">
+            <div class="project-card-inner">
+              <span class="project-no">NO. 01</span>
+              <h3 class="project-title">AI Expense Tracker</h3>
+              <p class="project-desc">A smart system that helps you track and understand your spending habits, making it
+                easier to save money and make better financial choices.</p>
+              <div class="tech-stack stamp-style">
+                <span>AI</span><span>Python</span><span>Data Analysis</span>
+              </div>
+              <a href="https://github.com/om-ahire/expense-tracker" class="project-link magnetic">View Project
+                &rarr;</a>
+              <div class="project-bg-element parallax-scroll" data-speed="0.1">INCOME</div>
+            </div>
+          </div>
+
+          <!-- Box 2 -->
+          <div class="ticket-card tilt-card fade-up stagger-1">
+            <div class="project-card-inner">
+              <span class="project-no">NO. 02</span>
+              <h3 class="project-title">NextEra</h3>
+              <p class="project-desc">A complete platform that connects customers,catering, and events. It includes
+                features like event tracking, an AI assistant, and helpful notifications.</p>
+              <div class="tech-stack stamp-style">
+                <span>Web App</span><span>AI Chatbot</span>
+              </div>
+              <a href="https://github.com/AakashHabrak/NEXTERA" class="project-link magnetic">View Project &rarr;</a>
+              <div class="project-bg-element parallax-scroll" data-speed="-0.1">EDUCATION</div>
+            </div>
+          </div>
+
+          <!-- Box 3 -->
+          <div class="ticket-card tilt-card fade-up">
+            <div class="project-card-inner">
+              <span class="project-no">NO. 03</span>
+              <h3 class="project-title">Trackizer UI</h3>
+              <p class="project-desc">A clean and beautiful design concept for an app that helps you manage all your
+                streaming subscriptions in one place without the usual clutter.</p>
+              <div class="tech-stack stamp-style">
+                <span>UI/UX</span><span>Figma</span>
+              </div>
+              <a href="https://github.com/om-ahire/Trackizer---Subscription-Tracker-App" target="_blank"
+                class="project-link magnetic">View Project &rarr;</a>
+              <div class="project-bg-element parallax-scroll" data-speed="0.15">DESIGN</div>
+            </div>
+          </div>
+
+          <!-- Box 4 -->
+          <div class="ticket-card tilt-card fade-up stagger-1">
+            <div class="project-card-inner">
+              <span class="project-no">NO. 04</span>
+              <h3 class="project-title">Run or Burn</h3>
+              <p class="project-desc">An exciting game project where I focused entirely on creating smooth player
+                movements and a really fun, easy-to-use game interface.</p>
+              <div class="tech-stack stamp-style">
+                <span>Game Dev</span><span>JavaScript</span>
+              </div>
+              <a href="#" class="project-link magnetic">View Project &rarr;</a>
+              <div class="project-bg-element parallax-scroll" data-speed="-0.12">GAMING</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications">
+      <div class="section-transition torn-top"></div>
+
+      <!-- Scroll-Driven Backdrops -->
+      <div class="text-bg bg-number parallax-scroll scale-bounce" data-speed="0.15" style="top: 10%; right: 10%;">03
+      </div>
+      <div class="text-bg bg-ampersand scroll-rotate" style="top: 40%; left: -10%; font-size: 40rem;">*</div>
+
+      <div class="container">
+        <div class="section-header slide-left">
+          <span class="vintage-label">Qualifications</span>
+          <h2 class="section-title">PART 03<br><span>Certifications</span></h2>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card tilt-card fade-up">
+            <div class="cert-seal scroll-rotate"></div>
+            <h3 class="cert-title">Front-End Dev</h3>
+            <p class="cert-issuer">Skill India &times; Reliance Foundation</p>
+          </div>
+          <div class="cert-card tilt-card fade-up stagger-1">
+            <div class="cert-seal scroll-rotate"></div>
+            <h3 class="cert-title">UI/UX Design</h3>
+            <p class="cert-issuer">Figma & Adobe XD Special</p>
+          </div>
+          <div class="cert-card tilt-card fade-up stagger-2">
+            <div class="cert-seal scroll-rotate"></div>
+            <h3 class="cert-title">Cloud Computing</h3>
+            <p class="cert-issuer">AWS, Azure & App Engine</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="expertise" class="skills">
+      <!-- Scroll-Driven Backdrops -->
+      <div class="text-bg bg-number parallax-scroll" data-speed="-0.15" style="bottom: 0%; left: 35%; opacity: 0.02;">04
+      </div>
+      <div class="text-bg bg-text scroll-shift-left" style="top: 25%; right: -20%;">APPLIED TECHNOLOGIES</div>
+
+      <div class="container scattered-container">
+        <div class="section-header center-header fade-up">
+          <h2 class="section-title">PART 04<br><span>My Skills</span></h2>
+        </div>
+        <div class="skills-scatter">
+          <div class="skill-stamp magnetic fade-up scroll-scale"
+            style="transform: rotate(-3deg); transform-origin: center;">HTML & CSS</div>
+          <div class="skill-stamp magnetic fade-up stagger-1 scroll-scale" style="transform: rotate(2deg);">JavaScript
+          </div>
+          <div class="skill-stamp magnetic fade-up stagger-1 scroll-scale" style="transform: rotate(2deg);">SQL</div>
+          <div class="skill-stamp magnetic fade-up stagger-2 scroll-scale" style="transform: rotate(-5deg);">UI/UX
+            Design</div>
+          <div class="skill-stamp magnetic fade-up scroll-scale" style="transform: rotate(4deg);">Figma / Adobe XD</div>
+          <div class="skill-stamp magnetic fade-up stagger-1 scroll-scale" style="transform: rotate(-1deg);">Python / AI
+          </div>
+          <div class="skill-stamp magnetic fade-up stagger-2 scroll-scale" style="transform: rotate(5deg);">Cloud
+            Services</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-box fade-up tilt-card">
+          <span class="vintage-label">Get in Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="contact-emotional handwritten-highlight scroll-scale">"Let’s build something amazing together."</p>
+          <div class="contact-links">
+            <a href="mailto:omahire2601@gmail.com" class="contact-stamp magnetic pulse-hover">Email Me</a>
+            <a href="https://www.linkedin.com/in/omahire/" class="contact-stamp magnetic pulse-hover"
+              target="_blank">LinkedIn</a>
+            <a href="https://github.com/om-ahire" class="contact-stamp magnetic pulse-hover" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Om. Designed to inspire.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
