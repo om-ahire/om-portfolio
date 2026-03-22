@@ -9,7 +9,7 @@
 
 ## 🌐 Live Demo
 
-🔗 https://your-portfolio-link.com
+🔗https://om-portfolio-1v4m.vercel.app/
 
 ---
 
